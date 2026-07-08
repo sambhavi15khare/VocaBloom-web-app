@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vocabloom</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+
+        <header>
+
+            <h1 class="logo">
+                Vocabloom
+            </h1>
+
+            <p class="tagline">
+                Grow your vocabulary one bloom at a time 🌸
+            </p>
+
+        </header>
+
+        <!-- DASHBOARD -->
+
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Score</h3>
+                <p id="score">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Streak</h3>
+                <p id="streak">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Best</h3>
+                <p id="best">0</p>
+            </div>
+
+        </section>
+
+        <!-- DIFFICULTY -->
+
+        <section class="difficulty-section">
+
+            <h2>
+                Choose Your Difficulty
+            </h2>
+
+            <div class="difficulty-buttons">
+
+                <button
+                    class="difficulty-btn"
+                    data-level="easy">
+
+                    🌸 EASY
+
+                </button>
+
+                <button
+                    class="difficulty-btn"
+                    data-level="medium">
+
+                    ✨ MEDIUM
+
+                </button>
+
+                <button
+                    class="difficulty-btn"
+                    data-level="hard">
+
+                    💎 HARD
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- START -->
+
+        <button id="startBtn" class="start-btn">
+
+            Start Blooming 🌷
+
+        </button>
+        <button id="restartBtn" class="start-btn">
+
+            Restart 🌸
+
+        </button>
+
+        <!-- GAME AREA -->
+
+        <section id="gameSection" class="hidden">
+
+            <div id="gameBoard">
+
+            </div>
+
+            <!-- MESSAGE -->
+
+            <div id="message">
+
+            </div>
+
+            <!-- MOBILE KEYBOARD -->
+
+            <div id="keyboard">
+
+            </div>
+
+            <!-- CONTROLS -->
+
+            <div class="controls">
+
+                <button id="enterBtn">
+
+                    Enter
+
+                </button>
+
+                <button id="deleteBtn">
+
+                    ⌫
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

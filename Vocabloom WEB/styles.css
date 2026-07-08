@@ -1,0 +1,499 @@
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        180deg,
+        #fff2eb 0%,
+        #ffd7ea 30%,
+        #efc6ff 65%,
+        #d8b4f8 100%
+    );
+
+    overflow-x:hidden;
+}
+
+/* ==========================
+   MAIN CONTAINER
+========================== */
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+    text-align:center;
+
+    padding-top:15px;
+    padding-bottom:40px;
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+.logo{
+
+    font-family:'Allura',cursive;
+
+    font-size:6rem;
+
+    color:#b03091;
+
+    text-shadow:
+    0 0 15px rgba(176,48,145,.20),
+    0 0 35px rgba(176,48,145,.15);
+
+    margin-bottom:5px;
+}
+
+.tagline{
+
+    color:#7a2e74;
+
+    font-size:1.2rem;
+
+    margin-bottom:25px;
+}
+
+/* ==========================
+   DASHBOARD
+========================== */
+
+.dashboard{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:30px;
+}
+
+.card{
+
+    width:180px;
+
+    padding:20px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,.65);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+    0 8px 20px rgba(176,48,145,.10);
+}
+
+.card h3{
+
+    color:#b03091;
+
+    margin-bottom:8px;
+}
+
+.card p{
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    color:#7a2e74;
+}
+
+/* ==========================
+   DIFFICULTY
+========================== */
+
+.difficulty-section h2{
+
+    color:#b03091;
+
+    margin-bottom:20px;
+}
+
+.difficulty-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:30px;
+}
+
+.difficulty-btn{
+
+    border:none;
+
+    background:white;
+
+    padding:16px 40px;
+
+    border-radius:20px;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:
+    0 8px 18px rgba(0,0,0,.05);
+}
+
+.difficulty-btn:hover{
+
+    transform:translateY(-4px);
+
+    background:#ffd7ea;
+}
+
+.difficulty-btn.active{
+
+    background:#b03091;
+
+    color:white;
+}
+
+/* ==========================
+   START BUTTON
+========================== */
+
+.start-btn{
+
+    border:none;
+
+    padding:18px 50px;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    font-size:1.1rem;
+
+    font-weight:600;
+
+    color:white;
+
+    background:
+    linear-gradient(
+        135deg,
+        #d95fb3,
+        #b03091
+    );
+
+    transition:.3s;
+
+    box-shadow:
+    0 10px 25px rgba(176,48,145,.25);
+}
+
+.start-btn:hover{
+
+    transform:scale(1.05);
+}
+
+/* ==========================
+   GAME SECTION
+========================== */
+
+.hidden{
+
+    display:none;
+}
+
+#gameSection{
+
+    margin-top:40px;
+}
+
+/* ==========================
+   BOARD
+========================== */
+
+#gameBoard{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-bottom:25px;
+    min-height:700px;
+}
+
+.board-row{
+
+    display:flex;
+
+    gap:10px;
+}
+
+.tile{
+
+    width:65px;
+    height:65px;
+
+    background:white;
+
+    border:3px solid #f6a6d7;
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:1.8rem;
+
+    font-weight:700;
+
+    color:#7a2e74;
+
+    text-transform:uppercase;
+
+    transition:.2s;
+}
+
+/* ==========================
+   WORDLE COLORS
+========================== */
+
+.correct{
+
+    background:#7ed957;
+
+    border-color:#7ed957;
+
+    color:white;
+}
+
+.present{
+
+    background:#ffd966;
+
+    border-color:#ffd966;
+
+    color:white;
+}
+
+.absent{
+
+    background:#a8a8a8;
+
+    border-color:#a8a8a8;
+
+    color:white;
+}
+
+/* ==========================
+   MESSAGE
+========================== */
+
+#message{
+
+    min-height:40px;
+
+    font-size:1.1rem;
+
+    font-weight:600;
+
+    color:#b03091;
+
+    margin-bottom:25px;
+}
+
+/* ==========================
+   KEYBOARD
+========================== */
+
+#keyboard{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:8px;
+
+    max-width:700px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+}
+
+.key{
+
+    width:45px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    box-shadow:
+    0 5px 10px rgba(0,0,0,.08);
+}
+
+/* ==========================
+   CONTROLS
+========================== */
+
+.controls{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+}
+
+.controls button{
+
+    border:none;
+
+    padding:12px 30px;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    color:white;
+
+    background:#b03091;
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:768px){
+
+    .logo{
+
+        font-size:4.5rem;
+    }
+
+    .tile{
+
+        width:50px;
+        height:50px;
+
+        font-size:1.3rem;
+    }
+
+    .difficulty-btn{
+
+        width:250px;
+    }
+
+    .card{
+
+        width:250px;
+    }
+}
+/* ==========================
+   ACTIVE ROW
+========================== */
+
+.active-row .tile{
+    border: 3px solid #c63ba2;
+    box-shadow: 0 0 18px rgba(198,59,162,0.25);
+    transition: all 0.3s ease;
+}
+
+/* ==========================
+   ACTIVE TILE
+========================== */
+
+.active-tile{
+    border: 3px solid #c63ba2 !important;
+    box-shadow: 0 0 25px rgba(198,59,162,0.45);
+    animation: bloomPulse 1s infinite;
+}
+
+@keyframes bloomPulse{
+
+    0%{
+        transform: scale(1);
+    }
+
+    50%{
+        transform: scale(1.08);
+    }
+
+    100%{
+        transform: scale(1);
+    }
+}
+
+.shake{
+    animation: shake 0.4s ease;
+}
+
+@keyframes shake{
+
+    0%{
+        transform: translateX(0);
+    }
+
+    20%{
+        transform: translateX(-8px);
+    }
+
+    40%{
+        transform: translateX(8px);
+    }
+
+    60%{
+        transform: translateX(-8px);
+    }
+
+    80%{
+        transform: translateX(8px);
+    }
+
+    100%{
+        transform: translateX(0);
+    }
+}
